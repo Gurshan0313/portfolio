@@ -1,4 +1,4 @@
-export const SITE={name:"Gurshan Sekhon",email:"gurshan1515@gmail.com",linkedin:"https://www.linkedin.com/in/gurshan-singh-sekhon/",github:"https://github.com/Gurshan0313",url:"https://your-domain.com"};
+export const SITE={name:"Gurshan Sekhon",email:"gurshan1515@gmail.com",linkedin:"https://www.linkedin.com/in/gurshan-singh-sekhon/",github:"https://github.com/Gurshan0313",url:"https://gurshansekhon.vercel.app/"};
 export const NAV=[["Home","/#home"],["About","/#about"],["Services","/#services"],["Projects","/#projects"],["Contact","/#contact"]] as const;
 export const SERVICES=[
 {t:"Business Website Development",d:"Professional websites that earn trust and turn visitors into enquiries.",i:["Professional business websites","Responsive layouts","Contact forms","SEO fundamentals"]},
