@@ -1,0 +1,4 @@
+import Link from "next/link";import Reveal from "./Reveal";import {PROCESS} from "@/lib/extras";
+export default function Process(){return <section id="process" className="container-x py-24"><h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">How I work</h2><p className="mt-3 max-w-xl text-muted">A simple, clear process from first conversation to launch.</p>
+<ol className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-4">{PROCESS.map((s,k)=><li key={s.n}><Reveal delay={k*.07} className="h-full"><div className="card h-full p-6"><p className="font-mono text-sm text-accent">{s.n}</p><h3 className="mt-3 text-lg font-medium">{s.t}</h3><p className="mt-2 text-sm text-muted">{s.d}</p></div></Reveal></li>)}</ol>
+<Reveal className="mt-10"><Link href="/#contact" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-medium text-black transition hover:bg-accent">Let&apos;s Discuss Your Idea</Link></Reveal></section>}
